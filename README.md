@@ -1,40 +1,27 @@
 # Es Teler Malang Berkah
 
-A one-page static website for Es Teler Malang Berkah, a local dessert drink stall in Malang, East Java, Indonesia. The page presents the stall, its menu, an online ordering link, and an embedded location map.
+Static website for Es Teler Malang Berkah, a local es teler stall in Purwantoro, Blimbing, Malang City, East Java, Indonesia.
 
-## Features
+**Live site:** https://es-teler-malang.pages.dev/ (Cloudflare Pages)
 
-- Responsive single-page layout for desktop and mobile
-- Menu section with the stall's signature drinks
-- Direct ordering link to the stall's GoFood listing
-- Embedded Google Maps location with lazy loading
-- No JavaScript, no build step, and no external assets besides the map embed and ordering link
+## About
 
-## Tech stack
+Es teler is a traditional Indonesian dessert drink made with coconut milk, avocado, jackfruit, and shaved ice. The stall is open every day, 10.00–20.00 WIB, at Jl. Candi Bajang Ratu III No.26, Purwantoro, Blimbing, Malang City 65122.
 
-- HTML5
-- CSS3 (flex-free, card-based layout with a mobile media query)
-- Google Maps embed and a GoFood ordering link
+- Google Maps: https://share.google/TPMKQtWxajlRVfg2Y
+- Order on GoFood: https://gofood.link/a/KQacAPj
 
-## Run locally
+## Tech
 
-Clone the repository, then serve the folder with any static file server:
+Plain static HTML/CSS, no build step, no JavaScript framework. Indonesian-language page with LocalBusiness (Restaurant) structured data, Open Graph/Twitter cards, `robots.txt`, and `sitemap.xml`. Hosted on Cloudflare Pages (free tier); this repository is the tidy source copy.
 
-```bash
-git clone https://github.com/ikipardi/estelermalang.github.io.git
-cd estelermalang.github.io
-python3 -m http.server 8000
-```
+## Files
 
-Open `http://localhost:8000` in your browser. Opening `index.html` directly also works.
-
-## Project structure
-
-```text
-index.html   Page content: about, menu, ordering, and location
-style.css    Layout, cards, and responsive rules
-```
+- `index.html` — the page (menu, location, opening hours, ordering links)
+- `style.css` — styles
+- `404.html` — not-found page
+- `robots.txt`, `sitemap.xml` — crawler files
 
 ## License
 
-MIT. See [LICENSE](LICENSE). The business name, menu, and address belong to the stall.
+MIT — see [LICENSE](LICENSE).
