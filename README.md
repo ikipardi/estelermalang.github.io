@@ -8,7 +8,6 @@ A one-page static website for Es Teler Malang Berkah, a local dessert drink stal
 - Menu section with the stall's signature drinks
 - Direct ordering link to the stall's GoFood listing
 - Embedded Google Maps location with lazy loading
-- Click-to-call phone number in the footer
 - No JavaScript, no build step, and no external assets besides the map embed and ordering link
 
 ## Tech stack
@@ -38,4 +37,4 @@ style.css    Layout, cards, and responsive rules
 
 ## License
 
-MIT. See [LICENSE](LICENSE). The business name, menu, address, and phone number belong to the stall.
+MIT. See [LICENSE](LICENSE). The business name, menu, and address belong to the stall.
